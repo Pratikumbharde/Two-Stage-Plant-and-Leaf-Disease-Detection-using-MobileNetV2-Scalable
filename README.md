@@ -72,8 +72,8 @@ Dataset/stage1/
 ├── val/
 │   ├── Apple/
 │   ├── Grape/
-│   ├── Tomato/
-│   └── Corn/
+│   ├── Peach/
+│   └── Raspberry/
 
 Stage-2: Apple Disease Classification
 Dataset/stage2/
@@ -174,3 +174,4 @@ B.Tech Computer Engineering
 ⭐ Final Note
 
 This project focuses not just on model accuracy, but on clean system design, scalability, and real-world usability, making it suitable for academic evaluation as well as industry interviews.#
+
